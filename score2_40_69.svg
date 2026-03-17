@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+  <rect width="800" height="420" fill="#f7fbff"/>
+  <rect x="30" y="30" width="740" height="360" rx="24" fill="#ffffff" stroke="#d9e2ef" stroke-width="2"/>
+  <text x="60" y="95" font-size="34" font-family="Arial, sans-serif" fill="#17324d">SCORE2: возраст 40–69 лет</text>
+  <text x="60" y="145" font-size="20" font-family="Arial, sans-serif" fill="#5f7388">В прототипе здесь размещен технический плейсхолдер.</text>
+  <text x="60" y="180" font-size="20" font-family="Arial, sans-serif" fill="#5f7388">При желании можно заменить файл на реальное изображение таблицы SCORE2.</text>
+  <rect x="60" y="220" width="180" height="110" rx="16" fill="#eaf1ff" stroke="#2f6fec"/>
+  <text x="88" y="280" font-size="26" font-family="Arial, sans-serif" fill="#2f6fec">Изображение 1</text>
+</svg>
